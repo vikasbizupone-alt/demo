@@ -1,0 +1,110 @@
+[
+  {
+    "id": "BR-2026-001",
+    "bidderName": "Kenji Tanaka",
+    "chassisNo": "NZE141-0127845",
+    "biddingDate": "2026-11-28",
+    "amount": 825000,
+    "remark": "Ready to proceed",
+    "status": "Pending"
+  },
+  {
+    "id": "BR-2026-002",
+    "bidderName": "Aiko Suzuki",
+    "chassisNo": "ZVW30-1842096",
+    "biddingDate": "2026-11-27",
+    "amount": 1120000,
+    "remark": "Please confirm vehicle condition",
+    "status": "Pending"
+  },
+  {
+    "id": "BR-2026-003",
+    "bidderName": "Hiroshi Sato",
+    "chassisNo": "GE6-1057382",
+    "biddingDate": "2026-11-26",
+    "amount": 465000,
+    "remark": "Offer valid for 3 days",
+    "status": "Closed"
+  },
+  {
+    "id": "BR-2026-004",
+    "bidderName": "Yuki Watanabe",
+    "chassisNo": "KSP130-2084517",
+    "biddingDate": "2026-11-25",
+    "amount": 690000,
+    "remark": "Interested in immediate purchase",
+    "status": "Pending"
+  },
+  {
+    "id": "BR-2026-005",
+    "bidderName": "Daichi Ito",
+    "chassisNo": "NCP81-5039214",
+    "biddingDate": "2026-11-24",
+    "amount": 540000,
+    "remark": "Shipping quote requested",
+    "status": "Pending"
+  },
+  {
+    "id": "BR-2026-006",
+    "bidderName": "Mei Yamamoto",
+    "chassisNo": "MH34S-1270641",
+    "biddingDate": "2026-11-23",
+    "amount": 380000,
+    "remark": "Final offer",
+    "status": "Closed"
+  },
+  {
+    "id": "BR-2026-007",
+    "bidderName": "Ren Nakamura",
+    "chassisNo": "GGH20-8015639",
+    "biddingDate": "2026-11-22",
+    "amount": 1480000,
+    "remark": "Awaiting inspection report",
+    "status": "Pending"
+  },
+  {
+    "id": "BR-2026-008",
+    "bidderName": "Sakura Kobayashi",
+    "chassisNo": "DAA-ZVW41-0048263",
+    "biddingDate": "2026-11-21",
+    "amount": 975000,
+    "remark": "Please hold until Friday",
+    "status": "Pending"
+  },
+  {
+    "id": "BR-2026-009",
+    "bidderName": "Takeshi Kato",
+    "chassisNo": "DBA-KE2FW-2164708",
+    "biddingDate": "2026-11-20",
+    "amount": 1210000,
+    "remark": "Includes transfer fees",
+    "status": "Closed"
+  },
+  {
+    "id": "BR-2026-010",
+    "bidderName": "Hana Yoshida",
+    "chassisNo": "JF1GP7-0452816",
+    "biddingDate": "2026-11-19",
+    "amount": 735000,
+    "remark": "Can collect this month",
+    "status": "Pending"
+  },
+  {
+    "id": "BR-2026-011",
+    "bidderName": "Kaito Yamada",
+    "chassisNo": "NZE161-7028341",
+    "biddingDate": "2026-11-18",
+    "amount": 605000,
+    "remark": "Please send additional photos",
+    "status": "Pending"
+  },
+  {
+    "id": "BR-2026-012",
+    "bidderName": "Rina Mori",
+    "chassisNo": "L175S-0081954",
+    "biddingDate": "2026-11-17",
+    "amount": 315000,
+    "remark": "Payment method confirmed",
+    "status": "Closed"
+  }
+]
